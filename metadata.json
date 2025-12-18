@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Nagra Platform Enterprise",
+  "description": "Elite AI Architecture & Infrastructure Control center",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
